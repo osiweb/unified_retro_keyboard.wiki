@@ -1,1 +1,1 @@
-test sidebar
+Shortcuts
