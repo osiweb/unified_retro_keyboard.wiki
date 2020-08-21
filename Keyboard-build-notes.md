@@ -45,43 +45,22 @@ I recommend installing the diodes and resistors at ALL switch positions.  Doing 
 ## Preparing the Aligner (futaba)
 
 ## Combining the PCB and aligner (futaba switches)
-##### Bending the stabilizer rod
-The aligner PCB includes a guide for bending the stabilizer.
-
-1. Start by creating a 90 degree bend about 2 cm from the end of the rod.  This allows enough room to clip the end down to the correct length later.
-
-    <img alt="First Bend" src="build-images/rod_first_bend.jpg" height=50% width=50%>
-
-1. Insert the bent end into one guide hole, and, keeping the rod as flat to the board as possible, use the second guide hole to estimate the position of the second bend.  Your estimate should be about 1mm short to allow for a bending radius.  Once you have the pliers positioned on the rod, make your 90 degree bend.
-
-    <img alt="Insert Rod in Guide" src="build-images/rod_insert_first_arm.jpg" height=50% width=50%>
-
-1. Look along the length of the rod to make sure that both "arms" are in line.  If necessary, align the two arms by twisting about the axis of the axis of the rod.
-
-1. Test the fit of the rod by inserting it into the guide holes.  Adjust as needed.
-
-    <img alt="Test Fit" src="build-images/test_fit_too_long.jpg" height=50% width=50%>
-
-1. Clip the arms of the rod to about 11 mm.
-
-    <img alt="Clip Arms to Length" src="build-images/stabilizer_rod_timmed_arms.jpg" height=50% width=50%>
 
 
-1. Install the Cherry MX stabilizers to the board.
+1. Install the Cherry MX stabilizers on the keyboard PCB.
 
-1. Install the spacebar and insert the rod.
-
-For futaba switches, no standoffs are required between the aligner and PCB,
-   since the futaba switches provide sufficently sturdy mechanical support.
-   
-1. For the futaba aligners, the simplest way to assemble is to install all the
-   key switches in the aligner by press-fitting them into place. Install the
-   switches necessary for the keyboard you plan to build. Shown below is the
-   switch configuration for the Apple II+ keyboard.
-   
 1. Install the cherry MX PCB-mount stabilizers onto the PCB.
 
    <img alt="Install the stabilizers" src="build-images/pcb_mount_stabilizers.jpg" height=50% width=50%>
+
+   For futaba switches, no standoffs are required between the aligner and PCB,
+   since the futaba switches provide sufficently sturdy mechanical support.
+   
+1. Install all the key switches in the aligner by press-fitting them into place. Install the
+   switches necessary for the keyboard you plan to build. Shown below is the
+   switch configuration for the Apple II+ keyboard.
+   
+
 
 1. Line up the pins of the switches in the aligner assembly with the PCB. The
    two assemblies should "zip" together easily. If you feel resistance, take the
@@ -107,20 +86,19 @@ For futaba switches, no standoffs are required between the aligner and PCB,
 
 
 ### The Spacebar Stabilizer
-<details><summary>#### Cherry MX keys</sumary>
+<details>
+<summary>Cherry MX keys</summary>
+
 The keyboard is designed to accommodate PCB-mounted Cherry-MX compatible Spacebar aligner hardware.  Most standard aligner kits come with pre-bend rods for a 6.25u spacebar.  Since the 8u spacebar in the retro-keyboards, you will need to bend your own rod.  I have included some sources for the rods below (1).
 
-#### Futaba MD4-PCS keys
-##### Stabilizer hardware
-See the Cherry MX section above for notes on installing the Cherry MX stabilizer hardware and bending the spacebar stabilizer rod.
+</details>
 
-<details><summary></summary>
-##### Longer Stabilizer posts for Futaba
-
-The Futaba aligner PCB includes two stabilizer posts, allowing the futaba keys to be used with the Cherry MX PCB-mount stabilizers.
+<details><summary>Futaba MD4-PCS keys</summary>
+The Futaba aligner PCB includes stabilizer posts for any keys that may use a stabilizer.  These posts allow the futaba keys to be used with the Cherry MX PCB-mount stabilizers.
 
 <img alt="Futaba stabilizer adapter posts" src="build-images/pre-breakaway.jpg" height=50% width=50%>
 
+#### How to use the futaba stabilizer posts
 1. Remove both posts from the PCB.  Newer revisions of the aligner board include perforations for easier break-away of the posts.
 
     <img alt="Break away posts from aligner" src="build-images/cutting_post.jpg" height=50% width=50%>
@@ -129,9 +107,9 @@ The Futaba aligner PCB includes two stabilizer posts, allowing the futaba keys t
 
     <img alt="Broken offfiling" src="build-images/futaba_posts_before_filing.jpg" height=38% width=38%> <img alt="Removed breakaway tabs" src="build-images/futaba_posts_breakaway_filed_off.jpg" height=38% width=38%>
 
-1. File away the area marked "File to 1.5mm".  The aligner includes a thickness gauge to test fitting, but it turns out that manufacturing tolerances are not adequate, and the gauge is not reliable.  Use a spare key cap to test the thickness.  The post should require some pressure to inert into the keycap base.
+1. File away the area marked "File to 1.5mm".  The aligner includes a thickness gauge to test fitting, but manufacturing tolerances may vary, so the best test of thickness is a spare key cap.  The post should require some pressure to insert into the key cap base.
 
-1. The post should be just under 4mm wide.  The post in this example is an early revision that was specified at 4mm, and ended being a sliver too wide to fit the keycap base.  It required a alittle extra filing along one side to fit properly.  The posts on newer revs are thinner and should not require extra filing to narrow side-to-side width.
+1. The post should be just under 4mm wide.  The post in this example is an early revision that was specified at 4mm, and ended being a sliver too wide to fit the key cap base.  It required a a little extra filing along one side to fit properly.  The posts on newer revs are thinner and should not require extra filing to narrow side-to-side width.
 
     <img alt="Posts before and after filing" src="build-images/futaba_posts_before_and_after.jpg" height=50% width=50%>
 
@@ -149,4 +127,26 @@ The Futaba aligner PCB includes two stabilizer posts, allowing the futaba keys t
 
 </details>
 
+<details><summary>Bending the stabilizer rod</summary>
+The aligner PCB includes a guide for bending the stabilizer.
+
+1. Start by creating a 90 degree bend about 2 cm from the end of the rod.  This allows enough room to clip the end down to the correct length later.
+
+    <img alt="First Bend" src="build-images/rod_first_bend.jpg" height=50% width=50%>
+
+1. Insert the bent end into one guide hole, and, keeping the rod as flat to the board as possible, use the second guide hole to estimate the position of the second bend.  Your estimate should be about 1mm short to allow for a bending radius.  Once you have the pliers positioned on the rod, make your 90 degree bend.
+
+    <img alt="Insert Rod in Guide" src="build-images/rod_insert_first_arm.jpg" height=50% width=50%>
+
+1. Look along the length of the rod to make sure that both "arms" are in line.  If necessary, align the two arms by twisting about the axis of the axis of the rod.
+
+1. Test the fit of the rod by inserting it into the guide holes.  Adjust as needed.
+
+    <img alt="Test Fit" src="build-images/test_fit_too_long.jpg" height=50% width=50%>
+
+1. Clip the arms of the rod to about 11 mm.
+
+    <img alt="Clip Arms to Length" src="build-images/stabilizer_rod_timmed_arms.jpg" height=50% width=50%>
+
+</details>
 
