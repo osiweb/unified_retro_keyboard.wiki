@@ -45,6 +45,32 @@ I recommend installing the diodes and resistors at ALL switch positions.  Doing 
 ## Preparing the Aligner (futaba)
 
 ## Combining the PCB and aligner (futaba switches)
+##### Bending the stabilizer rod
+The aligner PCB includes a guide for bending the stabilizer.
+
+1. Start by creating a 90 degree bend about 2 cm from the end of the rod.  This allows enough room to clip the end down to the correct length later.
+
+    <img alt="First Bend" src="build-images/rod_first_bend.jpg" height=50% width=50%>
+
+1. Insert the bent end into one guide hole, and, keeping the rod as flat to the board as possible, use the second guide hole to estimate the position of the second bend.  Your estimate should be about 1mm short to allow for a bending radius.  Once you have the pliers positioned on the rod, make your 90 degree bend.
+
+    <img alt="Insert Rod in Guide" src="build-images/rod_insert_first_arm.jpg" height=50% width=50%>
+
+1. Look along the length of the rod to make sure that both "arms" are in line.  If necessary, align the two arms by twisting about the axis of the axis of the rod.
+
+1. Test the fit of the rod by inserting it into the guide holes.  Adjust as needed.
+
+    <img alt="Test Fit" src="build-images/test_fit_too_long.jpg" height=50% width=50%>
+
+1. Clip the arms of the rod to about 11 mm.
+
+    <img alt="Clip Arms to Length" src="build-images/stabilizer_rod_timmed_arms.jpg" height=50% width=50%>
+
+
+1. Install the Cherry MX stabilizers to the board.
+
+1. Install the spacebar and insert the rod.
+
 For futaba switches, no standoffs are required between the aligner and PCB,
    since the futaba switches provide sufficently sturdy mechanical support.
    
@@ -81,39 +107,14 @@ For futaba switches, no standoffs are required between the aligner and PCB,
 
 
 ### The Spacebar Stabilizer
-#### Cherry MX keys
-##### Stabilizer hardware
+<details><summary>#### Cherry MX keys</sumary>
 The keyboard is designed to accommodate PCB-mounted Cherry-MX compatible Spacebar aligner hardware.  Most standard aligner kits come with pre-bend rods for a 6.25u spacebar.  Since the 8u spacebar in the retro-keyboards, you will need to bend your own rod.  I have included some sources for the rods below (1).
-##### Bending the stabilizer rod
-The aligner PCB includes a guide for bending the stabilizer.
-
-1. Start by creating a 90 degree bend about 2 cm from the end of the rod.  This allows enough room to clip the end down to the correct length later.
-
-    <img alt="First Bend" src="build-images/rod_first_bend.jpg" height=50% width=50%>
-
-1. Insert the bent end into one guide hole, and, keeping the rod as flat to the board as possible, use the second guide hole to estimate the position of the second bend.  Your estimate should be about 1mm short to allow for a bending radius.  Once you have the pliers positioned on the rod, make your 90 degree bend.
-
-    <img alt="Insert Rod in Guide" src="build-images/rod_insert_first_arm.jpg" height=50% width=50%>
-
-1. Look along the length of the rod to make sure that both "arms" are in line.  If necessary, align the two arms by twisting about the axis of the axis of the rod.
-
-1. Test the fit of the rod by inserting it into the guide holes.  Adjust as needed.
-
-    <img alt="Test Fit" src="build-images/test_fit_too_long.jpg" height=50% width=50%>
-
-1. Clip the arms of the rod to about 11 mm.
-
-    <img alt="Clip Arms to Length" src="build-images/stabilizer_rod_timmed_arms.jpg" height=50% width=50%>
-
-
-1. Install the Cherry MX stabilizers to the board.
-
-1. Install the spacebar and insert the rod.
 
 #### Futaba MD4-PCS keys
 ##### Stabilizer hardware
 See the Cherry MX section above for notes on installing the Cherry MX stabilizer hardware and bending the spacebar stabilizer rod.
 
+<details><summary></summary>
 ##### Longer Stabilizer posts for Futaba
 
 The Futaba aligner PCB includes two stabilizer posts, allowing the futaba keys to be used with the Cherry MX PCB-mount stabilizers.
@@ -146,6 +147,6 @@ The Futaba aligner PCB includes two stabilizer posts, allowing the futaba keys t
 
 <img alt="Stabilizer installed" src="build-images/stabilizer_installed_futaba.jpg" height=50% width=50%>
 
-
+</details>
 
 
