@@ -8,32 +8,29 @@ I recommend installing the diodes and resistors at ALL switch positions.  Doing 
    
    [[images/Tape_to_table.jpg]]
 
-   <img alt="Secure the PCB with space for the leads" src="images/Tape_to_table.jpg" height=50% width=50%>
-
 1. Using a lead-bender will help speed up the process and can help produce a
    neater result. However, neatness is not critical, as the diodes will be
    mostly hidden.
    
-   <img alt="Lead bending tool" src="images/bend_leads.jpg" height=50% width=50%>
+   [[images/bend_leads.jpg]]
 
 1. Check that the diodes are all facing the same (correct) direction.
 
-   <img alt="" src="images/Install_Diodes.jpg" height=50% width=50%>
+   [[images/Install_Diodes.jpg]]
 
 1. Once the diodes are inserted, I suggest using a piece of painters tape to
    keep then in place when you flip over the board for soldering.
 
-   <img alt="Use Painters' tape to secure components" src="images/Tape_parts_in_place.jpg" height=50% width=50%>
+   [[images/Tape_parts_in_place.jpg]]
 
 1. After installing the diodes, install all the through-hole resistors.
 
-   <img alt="All parts installed" src="images/All_TH_parts_installed.jpg" height=50% width=50%>
-
+   [[images/All_TH_parts_installed.jpg]]
 1. Finally, flip over the PCB and install the 40-pin connector on the back side
    (opposite side from the diodes and resistors).
    
    <img alt="Connector is opposite side fromg the through-hole components"
-   src="images/Connector_on_back.jpg" height=50% width=50%>
+   [[src="images/Connector_on_back.jpg]]
 
 1. It's important that the connector is seated flat to the PCB. To ensure a
    properly seated connector, first tack pins on opposite corners of the
@@ -41,7 +38,7 @@ I recommend installing the diodes and resistors at ALL switch positions.  Doing 
    onto the PCB. You will feel a small "snap" as the connector seats. Repeat for
    the other tacked pin.
 
-   <img alt="Tack corners of connector for flush install" src="images/Install_resistors.jpg" height=50% width=50%>
+   [[images/Install_resistors.jpg]]
 
 
 ## Preparing the Aligner (futaba)
