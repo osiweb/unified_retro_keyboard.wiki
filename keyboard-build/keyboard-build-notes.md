@@ -5,6 +5,8 @@ I recommend installing the diodes and resistors at ALL switch positions.  Doing 
 1. The keyboard is too big for most PCB holders. To keep the components flat as
    you insert them, I suggest taping the keyboard PCB to the edge of your bench,
    and install two rows at a time.
+   
+   [[images/Tape_to_table.jpg]]
 
    <img alt="Secure the PCB with space for the leads" src="images/Tape_to_table.jpg" height=50% width=50%>
 
