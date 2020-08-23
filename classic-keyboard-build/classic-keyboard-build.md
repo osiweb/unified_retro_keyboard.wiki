@@ -87,7 +87,9 @@ I recommend installing the diodes and resistors at ALL switch positions.  Doing 
 <details>
 <summary>Cherry MX keys</summary>
 
-The keyboard is designed to accommodate PCB-mounted Cherry-MX compatible Spacebar aligner hardware.  Most standard aligner kits come with pre-bend rods for a 6.25u spacebar.  Since the 8u spacebar in the retro-keyboards, you will need to bend your own rod.  I have included some sources for the rods below (1).
+The keyboard is designed to accommodate PCB-mounted Cherry-MX compatible Spacebar aligner hardware.  Most standard aligner kits come with pre-bend rods for a 6.25u spacebar.  Since the 8u spacebar in the retro-keyboards, you will need to bend your own rod.  I have included some sources for the rods below.
+
+Be sure to install the stabilizer hardware (except the rod) **before** combining the PCB and the aligner, since there will not be enough room to install the stabilizers once the two are assembled and soldered together.
 
 </details>
 
