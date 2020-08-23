@@ -29,8 +29,7 @@ I recommend installing the diodes and resistors at ALL switch positions.  Doing 
 1. Finally, flip over the PCB and install the 40-pin connector on the back side
    (opposite side from the diodes and resistors).
    
-   <img alt="Connector is opposite side fromg the through-hole components"
-   [[src="images/Connector_on_back.jpg]]
+   [[images/Connector_on_back.jpg]]
 
 1. It's important that the connector is seated flat to the PCB. To ensure a
    properly seated connector, first tack pins on opposite corners of the
@@ -50,7 +49,7 @@ I recommend installing the diodes and resistors at ALL switch positions.  Doing 
 
 1. Install the cherry MX PCB-mount stabilizers onto the PCB.
 
-   <img alt="Install the stabilizers" src="images/pcb_mount_stabilizers.jpg" height=50% width=50%>
+   [[images/pcb_mount_stabilizers.jpg]]
 
    For futaba switches, no standoffs are required between the aligner and PCB,
    since the futaba switches provide sufficently sturdy mechanical support.
