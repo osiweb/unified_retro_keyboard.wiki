@@ -7,10 +7,19 @@ Because the threads for the keyboard screws are angled relative to the case, I s
 I also suggest using thin insulating plastic washers beneath the screw heads to protect the PCB, although this is optional.
 
 
+
+<details>
+<summary>Mounting keyboards with Futaba MD4-PCS keys</summary>
 Parts:
+
 * (qty 4) standoff, 6-32, 3/16".  Example: https://www.mcmaster.com/93505A633
+
 * (qty 4) internal tooth lock washers, #6.  Example: https://www.mcmaster.com/91108A140
+
 * (qty 4) plastic washers, #6 (optional).  Example: https://www.mcmaster.com/90295A380
+
+</details>
+
 
 </details>
 
