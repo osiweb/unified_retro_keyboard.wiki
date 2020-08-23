@@ -6,4 +6,4 @@ This wiki will collect technical notes, assembly and configuration guides, tips 
 
 [Classic Keyboard build guide](classic-keyboard-build)
 
-[Apple II notes] (apple-ii-mount)
+[Apple II notes] (apple-ii-notes)
