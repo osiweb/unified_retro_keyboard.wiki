@@ -9,7 +9,7 @@ I also suggest using thin insulating plastic washers beneath the screw heads to 
 
 
 <details>
-<summary>Mounting keyboards with Futaba MD4-PCS keys</summary>
+<summary>Mounting keyboards with Cherry MX keys</summary>
 Parts:
 
 * (qty 4) standoff, 6-32, 3/16".  Example: https://www.mcmaster.com/93505A633
