@@ -6,7 +6,7 @@ This wiki will collect technical notes, assembly and configuration guides, tips 
 
 [Classic Keyboard build guide](classic-keyboard-build)
 
-[Apple II notes] (apple-ii-notes)
+[Apple II notes](apple-ii-notes)
 
 <details>
 <summary>Programming the Atmega chips</summary>
