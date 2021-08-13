@@ -8,6 +8,7 @@ This wiki will collect technical notes, assembly and configuration guides, tips 
 
 [Apple II notes](apple-ii-notes)
 
+[Encoder nodes (2560-based)](encoder-2560-notes)
 <details>
 <summary>Programming the Atmega chips</summary>
 Make sure that the DIV8 flag is OFF (or the chip will run at 1 MHz and you will find the encoder to be very sluggish), and the ISP programming flag is enabled (if you want to be able to program via the ISP header)
@@ -30,5 +31,18 @@ All other fuses disabled.
 </details>
 
 <details><summary>For ATMega2560</summary>
-TO DO
+Extended: 0xFF
+High: 0x99
+Low: 0xE7
+
+This corresponds to the following fuse settings
+
+- Brownout Detection Disabled (Extended byte)
+- JTAGEN (in system programming over JTAG) Enabled (High byte)
+- SPIEN (in system programming over SPI) Enabled (High byte)
+- Boot flash size 4096 ((high byte)
+- Full Swing Oscillator, xtal, fast rise, 4.1 ms startup (low byte)
+
+All other fuses disabled.
+
 </details>
