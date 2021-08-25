@@ -22,10 +22,10 @@ The footprints for D1-D16 are supposed to have a shorting jumper trace built in.
 If you are using a keyboard without any built-in diodes (such as a prefabricated key matrix), then install the diodes D1-D16 (1n914, in4148, or similar) to protect the row-scanning TTL outputs from conflicting logic levels in the event of simultaneous keypresses.  
 
 Here is an example of wire jumpers in stalled:
-<img alt="Wire jumper fix" src="images/wire_jumper_fix.jpg" height=75% width=75%>
+[[images/wire_jumper_fix.jpg]]
 
 For a neater look, you can also use low value DIP resistor arrays (I suggest 100 ohms or less) 8-wide parallel configuration to accomplish the same effect.  The picture below shows a pair of 22-ohm networks installed as jumpers.  The ends had to be ground down to make them fit.
-<img alt="Wire jumper fix" src="images/DIP_resistor_array_fix.jpg" height=75% width=75%>
+[[images/DIP_resistor_array_fix.jpg]]
 
 
 
