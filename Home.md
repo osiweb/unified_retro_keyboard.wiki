@@ -7,7 +7,8 @@ This wiki will collect technical notes, assembly and configuration guides, tips 
 [Classic Keyboard build guide](classic-keyboard-build)
 
 [Apple II build guide](apple-ii-notes/building.md)
-[Apple II notes](apple-ii-notes/apple-ii-notes.md)
+
+[Apple II notes](apple-ii-notes/apple-ii-notes)
 
 [Encoder nodes (2560-based)](encoder-2560-notes)
 <details>
