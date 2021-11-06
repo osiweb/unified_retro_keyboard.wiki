@@ -66,9 +66,10 @@ the torsion-box structure, along with the soldered-in keyswitches.
 
    [[images/aligner-assembly-screws.jpg]]
 
-2. turn over the aligner, and slip a 1/8" plastic spacer over each screw.
+2. Secure the screws to the aligner with painters tape or masking tape. Then,
+   turn over the aligner, and slip a 1/8" plastic spacer over each screw.
 
-   [[images/aligner-assembly-spacers.jpgaligner-assembly-spacers.jpg]]
+   [[images/aligner-assembly-spacers.jpg]]
 
 3. Fit the upside-down PCB over the screws to complete the aligner-spacer-PCB sandwich.
 
