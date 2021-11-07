@@ -13,6 +13,8 @@ If you got the kit from ReActiveMicro, then your kit will include:
 - a bag of components and connectors
 - a bag of #4 hardware to mount the aligner and encoder to the PCB
 - a bag of #6 hardware to mount the keyboard to an Apple II case.
+- a bag of Gateron Black key switches
+- a bag of custom keycaps
 
   [[images/parts.jpg]]
 
@@ -81,6 +83,7 @@ the torsion-box structure, along with the soldered-in keyswitches.
 
    [[images/aligner-assembly-complete.jpg]]
 
+   [[images/aligner-assembly-complete-front.jpg]]
 </details>
 
 <details>
@@ -90,8 +93,9 @@ the torsion-box structure, along with the soldered-in keyswitches.
 - The second key in the top row.
 - The first key in each of the second, third, and fourth rows
 - The third-to-last key in each row (the last two keys in each row will be unpopulated)
-- The spacebar keyboard
-  [[images/]]
+- The spacebar key
+
+  [[images/keys-boundaries.jpg]]
 
 2. Install the rest of the keys, filling in the rows between the "boundary" keys.
    [[images/]]
