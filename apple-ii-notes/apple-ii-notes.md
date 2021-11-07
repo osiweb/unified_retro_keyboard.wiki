@@ -93,17 +93,17 @@ the torsion-box structure, along with the soldered-in keyswitches.
 - The second key in the top row.
 - The first key in each of the second, third, and fourth rows
 - The third-to-last key in each row (the last two keys in each row will be unpopulated)
-- The spacebar key
 
   [[images/keys-boundaries.jpg]]
 
 2. Install the rest of the keys, filling in the rows between the "boundary" keys.
-   [[images/]]
 
 Notes:
 - I like to solder the switches in one row at a time.  That way, it's harder to miss a lead than if all the switches are installed before soldering.
 - The switch leads are thin and fragile.  Make sure the leads are straight before installing each switch.
-- Before soldering a row of switches inspect the PCB visually and by feel to make sure both leads made it through the PCB for each switch.
+- Before soldering a row of switches inspect the PCB visually and by feel to make sure both leads made it through the PCB for each switch.  If one key is bent (like the pic below) then you will have an opportunity to straighten it out.
+
+[[images/keys-bent-pin.jpg]]
 
 
 </details>
