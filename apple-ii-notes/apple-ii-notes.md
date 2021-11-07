@@ -29,8 +29,10 @@ parts will be difficult or impossible to add once the keyboard is assembled.  No
 [[images/smt_installed.jpg]]
 
 1. Solder the 40-pin header to the back side of the PCB. The connector should be
-   opposite the silk-screen side, as illustrated (ignore the nuts adjacent to
-   the connector. They are installed later.)
+   opposite the silk-screen side, as illustrated. The connector will be on the
+   same size as the surface mount resistor as shown in the photos, and the pins
+   will be soldered on the oppsosite side (the front side). Ignore the screws
+   adjacent to the connector in the second photo. They are installed later.
 
    [[images/connector-female.jpg]]
    
