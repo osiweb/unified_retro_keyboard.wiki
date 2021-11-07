@@ -29,9 +29,13 @@ parts will be difficult or impossible to add once the keyboard is assembled.  No
 [[images/smt_installed.jpg]]
 
 1. Solder the 40-pin header to the back side of the PCB. The connector should be
-   opposite the silk-screen side, as illustrated:
+   opposite the silk-screen side, as illustrated (ignore the nuts adjacent to
+   the connector. They are installed later.)
 
    [[images/connector-female.jpg]]
+   
+   [[images/aligner-assembly-sandwich.jpg]]
+
 
 1. Install the spacebar stabilizer hardware on the PCB. Make sure the metal
    stabilizer rod is properly installed. Both of the stabilizers should move
@@ -52,7 +56,7 @@ parts will be difficult or impossible to add once the keyboard is assembled.  No
 </details>
 
 <details>
-<summary>Assemble the keyboard aligner</summary>
+<summary>Assemble the keyboard+aligner frame</summary>
 
 The keyboard aligner not only ensures that the keys are properly aligned--it
 also forms a torsion box with the PCB to add stiffness to the completed
@@ -104,7 +108,6 @@ Notes:
 - Before soldering a row of switches inspect the PCB visually and by feel to make sure both leads made it through the PCB for each switch.  If one key is bent (like the pic below) then you will have an opportunity to straighten it out.
 
 [[images/keys-bent-pin.jpg]]
-
 
 </details>
 
