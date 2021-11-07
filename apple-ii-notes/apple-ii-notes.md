@@ -3,7 +3,7 @@
 This document walks through the keyboard assembly process for the classic keyboard in Apple II configuration, using Cherry MX keys.
 
 <details>
-<summary>Gather the parts</summary>
+<summary>**Gather the parts**</summary>
 
 If you got the kit from ReActiveMicro, then your kit will include:
 
@@ -117,6 +117,7 @@ Notes:
 
 <details>
 <summary>Install the LED</summary>
+
 Install the LED on the POWER switch. There is a slot along the bottom of the switch that provides access to the LED pads on the PCB.  The long lead is the anode (the + side), and should be on the LEFT side as you face the keyboard.  
 
 [[images/led-orientation.jpg]]
@@ -184,12 +185,53 @@ Next install the 40-pin male keyboard header as shown.  The two resistor arrays 
 </details>
 
 <details>
+<summary>Configure the options header for the Apple II keymap</summary>
+
+Place jumpers at positions 0, 1, and 7.  This does the following:
+
+- Positions 0-3 are the keymap ID. Positions 0 and 1 configure for keymap 3, the
+  Apple II ALL-CAPS configuration. See the "tweaks" section if you are
+  interested in an lowercase/uppercase keymap.
+
+- Position 7 sets positive or negative strobe. The Apple 1 and Apple 2 use a
+  positive strobe. However, the negative strobe works as well. The strobe is
+  triggered on the rising (trailing) edge of the negative strobe, instead of the
+  falling (leading) edge.
+-   
+[[images/encoder-basic-apple-settings.jpg]]
+
+</details>
+
+<details>
+<summary>Mount the encoder to the keyboard</summary>
+
+Mate the 40-pin connectors and install the two 1/4" #4-40 screws:
+
+[[images/encoder-mounted.jpg]]
+
+</details>
+
+
+
+<details>
 <summary></summary>
 
 </details>
 
-Notes on Apple II configuration
+<details>
+<summary></summary>
 
+</details>
+
+
+
+
+If you want Upper and Lower case, then you
+  can remove the jumper at position 1 to select keymap 2. However, be aware that
+  some keys will behave differently. For example, the POWER key becomes a CAPS
+  LOCK, and the N-^ and P-@ keys will behavee as regular upper/lower keys. The
+  Upper lower keymap is a work in progress, and I accept any suggestions.
+  
 Mount the keyboard to the case using 6-32 Male/Femail standoffs.  This will keep the keys from protruding too much, and provides room for the lid to slide between the case and the keyboard.
 
 Because the threads for the keyboard screws are angled relative to the case, I suggest using an internal-tooth lockwasher between the standoffs and the case to provide a bit of traction.
@@ -200,6 +242,7 @@ I also suggest using thin insulating plastic washers beneath the screw heads to 
 
 <details>
 <summary>Mounting keyboards with Cherry MX keys</summary>
+
 Parts:
 
 * (qty 4) standoff, 6-32, 3/16".  Example: https://www.mcmaster.com/93505A633
