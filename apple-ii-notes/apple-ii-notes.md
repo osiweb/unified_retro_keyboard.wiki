@@ -204,7 +204,7 @@ Place jumpers at positions 0, 1, and 7.  This does the following:
 </details>
 
 <details>
-<summary>Errata for encoder rev 4.2:</summary>
+<summary>Install the diode jumpers (Errata for encoder rev 4.2):</summary>
 
 The footprints for D1-D16 are supposed to have a shorting jumper trace built in.
 However, in the rev 4.2 encoder, these jumpers are missing. Therefore, wire
