@@ -161,7 +161,7 @@ The parallel out connector interfaces with the host computer.  If you plan to us
 
 [[images/encoder-output-connector.jpg]]
 
-**Note:** For the computer interface, I recomment using a dual-wipe socket, and ***not** a machine-pin socket.  Machine-pin sockets grip the pins more tightly and are more likely to bend pins on the ribbon cable as you remove and re-insert the cable connectors.
+**Note:** For the computer interface, I recomment using a dual-wipe socket, and **not** a machine-pin socket.  Machine-pin sockets grip the pins more tightly and are more likely to bend pins on the ribbon cable as you remove and re-insert the cable connectors.
 
 </details>
 
