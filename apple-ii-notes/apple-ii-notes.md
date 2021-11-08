@@ -1,9 +1,10 @@
-# Building the keyboard
+# Building up an Apple II replacement keyboard
 
-This document walks through the keyboard assembly process for the classic keyboard in Apple II configuration, using Cherry MX keys.
+This document walks through the keyboard assembly process for the classic
+keyboard in Apple II configuration, using Cherry MX keys.
 
 <details>
-<summary>**Gather the parts**</summary>
+<summary>Gather the parts</summary>
 
 If you got the kit from ReActiveMicro, then your kit will include:
 
