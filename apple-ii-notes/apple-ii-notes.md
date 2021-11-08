@@ -312,15 +312,24 @@ progress, and I accept any suggestions.
 <details>
 <summary>Use a different keyboard layout</summary>
 
-If the keyboard doesn't need to fit in an apple II case, then you might want a more complete ASCII keyboard layout.  The "classic" layout is modeled after the ADM-3A and can produce the full ASCII character set.  Simply add in the extra keys to fully populate the keyboard, and install the extra keycaps (included in the keycap set.)
+If the keyboard doesn't need to fit in an apple II case, then you might want a
+more complete ASCII keyboard layout. The "classic" layout is modeled after the
+ADM-3A and can produce the full ASCII character set. Simply add in the extra
+keys to fully populate the keyboard, and install the extra keycaps (included in
+the keycap set.)
 
 Select keymap 0 (no jumper at positions 0-3) for the full Upper/Lowercase keymap.
 
 Select keymap 1 (jumper at position 1) for the uppercase only keymap.
 
-Here is a full classic keyboard: (Note, this is an older prototype. The missing chunks are because I had not installed spacebar stabilizer hardware, and I had to break off some pieces of the PCB to gain enough access to install the stabilizers.)
+Here is a full classic keyboard:
 
 [[images/keycaps-full.jpg]]
+
+Note, this is an older prototype. The reason a chunk is missing chunk from the
+bottom is because I had not installed spacebar stabilizer hardware, and I had to
+break off the chunk to gain enough access to install the stabilizers after the
+keyboard was already soldered.
 
 </details>
 
