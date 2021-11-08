@@ -318,6 +318,8 @@ Select keymap 0 (no jumper at positions 0-3) for the full Upper/Lowercase keymap
 
 Select keymap 1 (jumper at position 1) for the uppercase only keymap.
 
+Here is a full classic keyboard: (Note, this is an older prototype. The missing chunks are because I had not installed spacebar stabilizer hardware, and I had to break off some pieces of the PCB to gain enough access to install the stabilizers.)
+
 [[images/keycaps-full.jpg]]
 
 </details>
