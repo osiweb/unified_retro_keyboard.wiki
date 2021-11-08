@@ -328,7 +328,7 @@ Here is a full classic keyboard:
 
 Note, this is an older prototype. The reason a chunk is missing chunk from the
 bottom is because I had not installed spacebar stabilizer hardware, and I had to
-break off the chunk to gain enough access to install the stabilizers after the
+break off the chunk to gain access to install the stabilizers after the
 keyboard was already soldered.
 
 </details>
