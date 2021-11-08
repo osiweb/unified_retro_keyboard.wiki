@@ -197,8 +197,40 @@ Place jumpers at positions 0, 1, and 7.  This does the following:
   positive strobe. However, the negative strobe works as well. The strobe is
   triggered on the rising (trailing) edge of the negative strobe, instead of the
   falling (leading) edge.
--   
+
 [[images/encoder-basic-apple-settings.jpg]]
+
+</details>
+
+<details>
+<summary>Errata for encoder rev 4.2:</summary>
+
+The footprints for D1-D16 are supposed to have a shorting jumper trace built in.
+However, in the rev 4.2 encoder, these jumpers are missing. Therefore, wire
+jumpers must be installed in the D1-D16 positions for the keyboard to scan
+correctly. The diode footprints can be jumpered with wire, or with a small-value
+resistors. Be aware that any resistor used as a jumper forms a divider with the
+internal pullups on the column inputs, which are 100K or more, so anything less
+than 10K should be fine. I suggest using a value less than 1K.
+
+If you have the ReActiveMicro kit, then you have two DIP resistor arrays
+included. The ends of these DIP resistor arrays have been ground down to allow
+both arrays to fit end-to-end, as shown.  Don't worry if both arrays don't seat
+perfectly flush.  The orientation doesn't matter.
+
+With individual jumpers installed:
+
+[[images/encoder-d1-d16-jumpers.jpg]]
+
+With DIP arrays installed:
+
+[[images/encoder-kbd-connector.jpg]]
+
+Note: If you are using the encoder with a keyboard without any built-in diodes (such
+as the original Apple II keyboard, or a prefabricated key matrix), then populate
+the diodes D1-D16 with 1n4148, 1n914, or any similar small-signal diodes to
+protect the row-scanning TTL outputs from conflicting logic levels in the event
+of simultaneous keypresses.
 
 </details>
 
@@ -211,54 +243,80 @@ Mate the 40-pin connectors and install the two 1/4" #4-40 screws:
 
 </details>
 
+<details>
+<summary>Install in the Apple II</summary>
 
+The original Apple II keyboard has a metal frame that holds the keyboard a bit
+below the level of the case. Since we don't have a frame to provide spacing, we
+must install standoffs to properly set the keyboard height.
+
+1. You will need 4 standoffs. Choose the right standoffs for the keys in your
+   keyboard:
+
+- For Cherry MX keys, use a 6-32, 3/16" male-female threaded standoff.
+  Example: https://www.mcmaster.com/93505A633
+
+- For futaba MD4-PCS keys, use a 6-32, 5/8" male-female threaded standoff.
+  Example: https://www.mcmaster.com/93505A443
+
+1. Install the standoffs:
+
+[[images/Cherry_spacers.jpg]]
+
+1. Install the cable. This is easier to do before the keyboard is mounted in the
+   case.
+
+1. Mount the keyboard on the spacers and secure with 1/4" 6-32 machine screws.
+   You may optionally use plastic spacers to protect the PCB. Don't fully
+   tighten the screws.
+   
+1. Adjust the keyboard as necessary so that the spacing around the edges of the
+   keyboard is even, then tighten the screws.
+
+  [[images/Cherry_Keyboard.jpg]]
+
+</details>
+
+## Tweaks
 
 <details>
-<summary></summary>
+<summary>Make the LED brighter</summary>
+
+You can make the LED brighter, if you desire, by decreasing the value of the
+current-limiting resistor on the keyboard PCB. If your keyboard has a 330-ohm
+SMT resistor already installed, you don't need to remove it. The resistor
+footprint includes SMT and through-hole pads, so you can simply install an extra
+resistor in the through-hole pads, which will form a parallel circuit with the installed resistor.
+
+For example, if the LED diode drop is about 2V, then with a 5V supply, there is about 3V across the resistor.  For a 330 ohm resistor, the current is about 10 mA.  If you want 20 mA, you need approximately 150 ohsms, so you can install a 270 ohm resistor (giving 148 ohms in parallel with the 330 ohm resistor) or 330 ohm (giving 165 ohms).If you want 15 mA, you want an effective resistance of about 200 ohms, so a 470 ohm resistor would give 193.88 ohms in parallel with the 330 ohm resistor.   
 
 </details>
 
 <details>
-<summary></summary>
+<summary>Use an Lowercase/Uppercase Apple keymap</summary>
 
-</details>
-
-
-
-
-If you want Upper and Lower case, then you
-  can remove the jumper at position 1 to select keymap 2. However, be aware that
-  some keys will behave differently. For example, the POWER key becomes a CAPS
-  LOCK, and the N-^ and P-@ keys will behavee as regular upper/lower keys. The
-  Upper lower keymap is a work in progress, and I accept any suggestions.
-  
-Mount the keyboard to the case using 6-32 Male/Femail standoffs.  This will keep the keys from protruding too much, and provides room for the lid to slide between the case and the keyboard.
-
-Because the threads for the keyboard screws are angled relative to the case, I suggest using an internal-tooth lockwasher between the standoffs and the case to provide a bit of traction.
-
-I also suggest using thin insulating plastic washers beneath the screw heads to protect the PCB, although this is optional.
-
-
-
-<details>
-<summary>Mounting keyboards with Cherry MX keys</summary>
-
-Parts:
-
-* (qty 4) standoff, 6-32, 3/16".  Example: https://www.mcmaster.com/93505A633
-* (qty 4) internal tooth lock washers, #6.  Example: https://www.mcmaster.com/91108A140
-* (qty 4) plastic washers, #6 (optional).  Example: https://www.mcmaster.com/90295A380
-
-</details>
-
+If you want Upper and Lower case, then you can remove the jumper at position 1
+to select keymap 2. However, be aware that some keys will behave differently.
+For example, the POWER key becomes a CAPS LOCK, and the N-^ and P-@ keys will
+behavee as regular upper/lower keys. The Upper lower keymap is a work in
+progress, and I accept any suggestions.
 
 </details>
 
 <details>
-<summary>Mounting keyboards with Futaba MD4-PCS keys</summary>
-Parts:
+<summary>Use a different keyboard layout</summary>
 
-* (qty 4) standoff, 6-32, 5/8".  Example: https://www.mcmaster.com/93505A443
-* (qty 4) internal tooth lock washers, #6.  Example: https://www.mcmaster.com/91108A140
-* (qty 4) plastic washers, #6 (optional).  Example: https://www.mcmaster.com/90295A380
+If the keyboard doesn't need to fit in an apple II case, then you might want a more complete ASCII keyboard layout.  The "classic" layout is modeled after the ADM-3A and can produce the full ASCII character set.  Simply add in the extra keys to fully populate the keyboard, and install the extra keycaps (included in the keycap set.)
+
+Select keymap 0 (no jumper at positions 0-3) for the full Upper/Lowercase keymap.
+
+Select keymap 1 (jumper at position 1) for the uppercase only keymap.
+
+[[images/keycaps-full.jpg]]
+
 </details>
+
+ 
+
+
+
