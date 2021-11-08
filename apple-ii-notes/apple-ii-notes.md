@@ -159,6 +159,8 @@ fine without the crystal.
 
 The parallel out connector interfaces with the host computer.  If you plan to use the keyboard with an Apple 1, Mimeo 1, or similar clone, then install the 16-pin socket in the Apple 1 location.  If you plan to use the keyboard with an Apple II/II+ or a Replica 1, then use the Apple 2 connector.  Of course, you can install sockets in both connectors if you want to use the keyboard with either type of machine.
 
+[[images/encoder-output-connector.jpg]]
+
 **Note:** For the computer interface, I recomment using a dual-wipe socket, and ***not** a machine-pin socket.  Machine-pin sockets grip the pins more tightly and are more likely to bend pins on the ribbon cable as you remove and re-insert the cable connectors.
 
 </details>
