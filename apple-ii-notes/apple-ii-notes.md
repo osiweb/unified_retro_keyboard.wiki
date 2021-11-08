@@ -283,12 +283,17 @@ must install standoffs to properly set the keyboard height.
 <summary>Make the LED brighter</summary>
 
 You can make the LED brighter, if you desire, by decreasing the value of the
-current-limiting resistor on the keyboard PCB. If your keyboard has a 330-ohm
-SMT resistor already installed, you don't need to remove it. The resistor
-footprint includes SMT and through-hole pads, so you can simply install an extra
-resistor in the through-hole pads, which will form a parallel circuit with the installed resistor.
+current-limiting resistor on the keyboard PCB. 
 
-For example, if the LED diode drop is about 2V, then with a 5V supply, there is about 3V across the resistor.  For a 330 ohm resistor, the current is about 10 mA.  If you want 20 mA, you need approximately 150 ohsms, so you can install a 270 ohm resistor (giving 148 ohms in parallel with the 330 ohm resistor) or 330 ohm (giving 165 ohms).If you want 15 mA, you want an effective resistance of about 200 ohms, so a 470 ohm resistor would give 193.88 ohms in parallel with the 330 ohm resistor.   
+The brightness of the POWER lamp LED is controlled by the current-limiting resistors R1 and R4.  Both R1 and R4 are wired in parallel, and typically only one need be installed. R1 has a through-hole footprint, and R4 has and surfact mount (SMT) footprint, and may be pre-installed.  (It will be pre-installed if you got the keyboard as a kit, and won't be installed if you had the PCB fabricated yourself without any assembly.)
+
+If your keyboard has a 330-ohm SMT resistor already installed at R4, you don't
+need to remove it. You can simply install a through-hole resistor at R1, which
+will form a parallel circuit with the installed resistor.
+
+For example, if the LED diode drop is about 2V, then with a 5V supply, there is about 3V across the resistor.  For a 330 ohm resistor, the current is about 10 mA.  If you want 20 mA, you need approximately 150 ohsms, so you can install a 270 ohm resistor (giving 148 ohms in parallel with the 330 ohm resistor) or 330 ohm (giving 165 ohms).
+
+If you want 15 mA, you want an effective resistance of about 200 ohms, so a 470 ohm resistor would give 193.88 ohms in parallel with the 330 ohm resistor.   
 
 </details>
 
