@@ -339,7 +339,7 @@ Keymaps for Classic Layout:
 | 0  | 1  | 2  | 3  |  Map Number | Keymap                   |
 |----|----|----|----|-------------|--------------------------|
 | -  |  - |  - |  - |    0        |  Classic, Uppler / Lower |
-| -  |  + |  - |  - |    1        |  Classic, ALL CAPS       |
+| +  |  - |  - |  - |    1        |  Classic, ALL CAPS       |
 
 Key: 
 
