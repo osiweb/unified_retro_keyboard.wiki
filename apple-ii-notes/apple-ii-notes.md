@@ -301,13 +301,26 @@ If you want 15 mA, you want an effective resistance of about 200 ohms, so a 470 
 </details>
 
 <details>
-<summary>Use an Lowercase/Uppercase Apple keymap</summary>
+<summary>Use a Lowercase/Uppercase Apple keymap</summary>
 
 If you want Upper and Lower case, then you can remove the jumper at position 1
 to select keymap 2. However, be aware that some keys will behave differently.
 For example, the POWER key becomes a CAPS LOCK, and the N-^ and P-@ keys will
 behavee as regular upper/lower keys. The Upper lower keymap is a work in
 progress, and I accept any suggestions.
+
+Keymaps for Apple Layout:
+
+| 0  | 1  | 2  | 3  |  Map Number | Keymap                   |
+|----|----|----|----|-------------|--------------------------|
+| +  |  - |  - |  - |    2        | Apple II, Uppler / Lower |
+| +  |  + |  - |  - |    3        | Apple II, ALL CAPS       |
+
+Key: 
+
+|+ | Jumper installed|
+|--|-----------------|
+|- | No Jumper       |
 
 </details>
 
@@ -320,9 +333,18 @@ ADM-3A and can produce the full ASCII character set. Simply add in the extra
 keys to fully populate the keyboard, and install the extra keycaps (included in
 the keycap set.)
 
-Select keymap 0 (no jumper at positions 0-3) for the full Upper/Lowercase keymap.
+Keymaps for Classic Layout:
+| 0  | 1  | 2  | 3  |  Map Number | Keymap                   |
+|----|----|----|----|-------------|--------------------------|
+| -  |  - |  - |  - |    0        |  Classic, Uppler / Lower |
+| -  |  + |  - |  - |    1        |  Classic, ALL CAPS       |
 
-Select keymap 1 (jumper at position 1) for the uppercase only keymap.
+Key: 
+
+|+ | Jumper installed|
+|--|-----------------|
+|- | No Jumper       |
+
 
 Here is a full classic keyboard:
 
