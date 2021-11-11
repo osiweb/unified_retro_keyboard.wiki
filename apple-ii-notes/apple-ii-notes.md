@@ -303,17 +303,19 @@ If you want 15 mA, you want an effective resistance of about 200 ohms, so a 470 
 <details>
 <summary>Use a Lowercase/Uppercase Apple keymap</summary>
 
-If you want Upper and Lower case, then you can remove the jumper at position 1
+If you want Upper and Lower case, then you can remove the jumper at position 0
+leaving the jumper at position 1 in place
 to select keymap 2. However, be aware that some keys will behave differently.
 For example, the POWER key becomes a CAPS LOCK, and the N-^ and P-@ keys will
-behavee as regular upper/lower keys. The Upper lower keymap is a work in
-progress, and I accept any suggestions.
+behave as regular upper/lower keys. I have not yet added the "@" and "^" keys
+back in to the map.  The Upper lower keymap is a work in progress,
+and I accept any suggestions.
 
 Keymaps for Apple Layout:
 
 | 0  | 1  | 2  | 3  |  Map Number | Keymap                   |
 |----|----|----|----|-------------|--------------------------|
-| +  |  - |  - |  - |    2        | Apple II, Uppler / Lower |
+| -  |  + |  - |  - |    2       | Apple II, Uppler / Lower |
 | +  |  + |  - |  - |    3        | Apple II, ALL CAPS       |
 
 Key: 
