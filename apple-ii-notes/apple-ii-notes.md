@@ -52,7 +52,7 @@ parts will be difficult or impossible to add once the keyboard is assembled.  No
    [[images/spacebar-stabilizer-hardware-installed.jpg]]
 
 1. Install the two encoder standoffs as shown: The nuts will be on the front of
-   the keyboard (the silk screen side).  No locknuts are necessary here.
+   the keyboard (the silk screen side).  No locknuts are necessary here. The following photos show the installed standoffs and 40-pin header.  (Ignore the extra screws sticking up through the PCB.  This photo is actually a slightly later stage of assembly.)
 
    [[images/encoder-standoffs-back.jpg]]
 
