@@ -4,6 +4,12 @@ Welcome to the  **Unified Retro Keyboard Project** wiki!
 
 This wiki will collect technical notes, assembly and configuration guides, tips and more.
 
+## Downloads:
+
+Download the latest release of the firmware [here](https://osiweb.github.io/unified_retro_keyboard)
+
+## Build notes:
+
 [Classic Keyboard build guide](classic-keyboard-build)
 
 [Apple II notes](apple-ii-notes/apple-ii-notes)
