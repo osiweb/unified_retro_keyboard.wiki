@@ -261,14 +261,20 @@ The original Apple II keyboard has a metal frame that holds the keyboard a bit
 below the level of the case. Since we don't have a frame to provide spacing, we
 must install standoffs to properly set the keyboard height.
 
-1. You will need 4 standoffs. Choose the right standoffs for the keys in your
-   keyboard:
+<details>
+<summary> Materials
+
+You will need 4 standoffs. Choose the right standoffs for the keys in your
+keyboard:
 
 - For Cherry MX keys, use a 6-32, 3/16" male-female threaded standoff.
   Example: https://www.mcmaster.com/93505A633
 
 - For futaba MD4-PCS keys, use a 6-32, 5/8" male-female threaded standoff.
   Example: https://www.mcmaster.com/93505A443
+
+<details> 
+<summary> Installation
 
 1. Install the standoffs:
 
@@ -285,6 +291,7 @@ must install standoffs to properly set the keyboard height.
    keyboard is even, then tighten the screws.
 
   [[images/Cherry_Keyboard.jpg]]
+</details>
 
 ## Tweaks
 
