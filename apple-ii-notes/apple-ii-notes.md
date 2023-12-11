@@ -255,14 +255,14 @@ Mate the 40-pin connectors and install the two 1/4" #4-40 screws:
 
 </details>
 
-## Install in the Apple II</summary>
+## Install in the Apple II
 
 The original Apple II keyboard has a metal frame that holds the keyboard a bit
 below the level of the case. Since we don't have a frame to provide spacing, we
 must install standoffs to properly set the keyboard height.
 
 <details>
-<summary> Materials
+<summary> Mounting Hardware</summary>
 
 You will need 4 standoffs. Choose the right standoffs for the keys in your
 keyboard:
@@ -273,8 +273,10 @@ keyboard:
 - For futaba MD4-PCS keys, use a 6-32, 5/8" male-female threaded standoff.
   Example: https://www.mcmaster.com/93505A443
 
-<details> 
-<summary> Installation
+</details> 
+
+<details>
+<summary> Installation </summary>
 
 1. Install the standoffs:
 
