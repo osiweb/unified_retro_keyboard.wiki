@@ -255,8 +255,7 @@ Mate the 40-pin connectors and install the two 1/4" #4-40 screws:
 
 </details>
 
-<details>
-<summary>Install in the Apple II</summary>
+## Install in the Apple II</summary>
 
 The original Apple II keyboard has a metal frame that holds the keyboard a bit
 below the level of the case. Since we don't have a frame to provide spacing, we
@@ -286,8 +285,6 @@ must install standoffs to properly set the keyboard height.
    keyboard is even, then tighten the screws.
 
   [[images/Cherry_Keyboard.jpg]]
-
-</details>
 
 ## Tweaks
 
