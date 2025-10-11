@@ -16,6 +16,8 @@ Download the latest release of the firmware [here](https://osiweb.github.io/unif
 
 [Encoder notes (2560-based)](encoder-2560-notes)
 
+[Encoder notes (through-hole, Atmega328P-based)](encoder-328p-notes)
+
 <details>
 <summary>Programming the Atmega chips</summary>
 Make sure that the DIV8 flag is OFF (or the chip will run at 1 MHz and you will find the encoder to be very sluggish), and the ISP programming flag is enabled (if you want to be able to program via the ISP header)
